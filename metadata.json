@@ -1,0 +1,7 @@
+{
+  "name": "FluidmotionTV - Dragon 9 Temporal Engine & Media Register",
+  "description": "Core master intelligence for FluidmotionTV featuring the Dragon 9 54-minute hour protocol, Dinero9 sovereign exchange and liquidity terminal, 36-node global synchronization, native electronic currency register, and multimodal localization studio.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
